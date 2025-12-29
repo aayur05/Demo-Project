@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nova Front Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+
+    /* NAVBAR */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 80px;
+    }
+
+    header h1 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #38bdf8;
+    }
+
+    nav a {
+      margin-left: 32px;
+      text-decoration: none;
+      color: #e5e7eb;
+      font-weight: 400;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    /* HERO */
+    .hero {
+      padding: 120px 80px;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .hero h2 {
+      font-size: 56px;
+      font-weight: 700;
+      line-height: 1.1;
+      margin-bottom: 24px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #cbd5f5;
+      margin-bottom: 40px;
+      max-width: 500px;
+    }
+
+    .hero button {
+      padding: 16px 36px;
+      font-size: 16px;
+      border: none;
+      border-radius: 40px;
+      background: linear-gradient(135deg, #38bdf8, #6366f1);
+      color: #fff;
+      cursor: pointer;
+    }
+
+    .hero button:hover {
+      opacity: 0.9;
+    }
+
+    .hero-card {
+      background: #020617;
+      border-radius: 24px;
+      padding: 40px;
+      box-shadow: 0 40px 80px rgba(0,0,0,0.4);
+    }
+
+    .hero-card h3 {
+      font-size: 22px;
+      margin-bottom: 20px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .stat {
+      background: #0f172a;
+      padding: 24px;
+      border-radius: 16px;
+      text-align: center;
+    }
+
+    .stat h4 {
+      font-size: 28px;
+      color: #38bdf8;
+    }
+
+    .stat span {
+      font-size: 14px;
+      color: #94a3b8;
+    }
+
+    /* FEATURES */
+    .features {
+      padding: 80px;
+      background: #020617;
+    }
+
+    .features h2 {
+      font-size: 40px;
+      margin-bottom: 40px;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+
+    .feature {
+      background: #0f172a;
+      padding: 32px;
+      border-radius: 20px;
+    }
+
+    .feature h3 {
+      margin-bottom: 12px;
+      color: #38bdf8;
+    }
+
+    .feature p {
+      color: #cbd5f5;
+      font-size: 15px;
+    }
+
+    /* FOOTER */
+    footer {
+      padding: 40px 80px;
+      text-align: center;
+      color: #64748b;
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 80px 32px;
+      }
+
+      header {
+        padding: 24px 32px;
+      }
+
+      .features {
+        padding: 60px 32px;
+      }
+
+      .feature-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Nova</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Features</a>
+      <a href="#">Pricing</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h2>Build Modern Digital Experiences</h2>
+      <p>
+        A clean, fast, and scalable front page UI designed to help you launch
+        products that look premium and feel effortless.
+      </p>
+      <button>Get Started</button>
+    </div>
+
+    <div class="hero-card">
+      <h3>Platform Overview</h3>
+      <div class="stats">
+        <div class="stat">
+          <h4>120+</h4>
+          <span>Clients</span>
+        </div>
+        <div class="stat">
+          <h4>98%</h4>
+          <span>Satisfaction</span>
+        </div>
+        <div class="stat">
+          <h4>24/7</h4>
+          <span>Support</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <h2>Why Choose Nova</h2>
+    <div class="feature-grid">
+      <div class="feature">
+        <h3>Clean UI</h3>
+        <p>Minimal and modern interface designed for clarity and performance.</p>
+      </div>
+      <div class="feature">
+        <h3>Fast Setup</h3>
+        <p>Plug-and-play layout you can customize in minutes.</p>
+      </div>
+      <div class="feature">
+        <h3>Scalable</h3>
+        <p>Built with future growth and adaptability in mind.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Nova UI. All rights reserved.
+  </footer>
+
+</body>
+</html>
